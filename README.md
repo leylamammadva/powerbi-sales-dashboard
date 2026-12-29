@@ -24,6 +24,13 @@ The fixed-seed generator writes `sales.csv`, `products.csv`, and
 `customers.csv` to `data/generated/`. The sample files are committed so the
 dashboard can be explored without running Python.
 
+Run the reproducibility and data-quality checks with:
+
+```powershell
+py -m pip install -r requirements-dev.txt
+pytest
+```
+
 ## Build the report in Power BI Desktop
 
 1. Open a blank report and create a text parameter named `pDataFolder` with the
