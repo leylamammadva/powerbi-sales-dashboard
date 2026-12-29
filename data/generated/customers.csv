@@ -1,0 +1,151 @@
+CustomerID,Segment,SignupDate
+C-0001,Enterprise,2023-10-09
+C-0002,Enterprise,2021-08-27
+C-0003,Small Business,2023-07-08
+C-0004,Enterprise,2024-01-01
+C-0005,Small Business,2022-12-13
+C-0006,Enterprise,2023-05-09
+C-0007,Consumer,2022-12-06
+C-0008,Small Business,2023-09-23
+C-0009,Consumer,2023-09-02
+C-0010,Consumer,2022-12-13
+C-0011,Consumer,2022-11-06
+C-0012,Consumer,2022-04-14
+C-0013,Consumer,2022-06-13
+C-0014,Enterprise,2023-10-25
+C-0015,Consumer,2021-11-04
+C-0016,Consumer,2023-12-05
+C-0017,Enterprise,2023-05-13
+C-0018,Enterprise,2022-11-20
+C-0019,Small Business,2023-01-04
+C-0020,Enterprise,2023-12-01
+C-0021,Enterprise,2023-09-10
+C-0022,Enterprise,2023-06-13
+C-0023,Consumer,2023-08-30
+C-0024,Consumer,2022-04-21
+C-0025,Consumer,2023-09-05
+C-0026,Consumer,2022-06-15
+C-0027,Small Business,2023-10-05
+C-0028,Enterprise,2022-09-17
+C-0029,Small Business,2022-10-05
+C-0030,Enterprise,2023-07-05
+C-0031,Enterprise,2023-02-04
+C-0032,Enterprise,2022-10-01
+C-0033,Enterprise,2021-10-05
+C-0034,Small Business,2022-11-19
+C-0035,Enterprise,2023-10-19
+C-0036,Enterprise,2022-06-04
+C-0037,Small Business,2022-03-02
+C-0038,Enterprise,2023-12-03
+C-0039,Small Business,2021-08-09
+C-0040,Enterprise,2021-08-25
+C-0041,Consumer,2023-01-14
+C-0042,Consumer,2022-06-23
+C-0043,Enterprise,2022-04-27
+C-0044,Small Business,2023-07-21
+C-0045,Small Business,2023-01-27
+C-0046,Small Business,2022-12-28
+C-0047,Consumer,2022-06-09
+C-0048,Consumer,2022-02-18
+C-0049,Small Business,2022-06-22
+C-0050,Small Business,2022-06-03
+C-0051,Enterprise,2023-08-03
+C-0052,Consumer,2023-01-07
+C-0053,Enterprise,2022-04-03
+C-0054,Enterprise,2021-09-23
+C-0055,Enterprise,2022-06-28
+C-0056,Enterprise,2022-05-27
+C-0057,Consumer,2022-08-05
+C-0058,Small Business,2021-09-08
+C-0059,Small Business,2022-07-24
+C-0060,Consumer,2023-02-21
+C-0061,Enterprise,2023-12-07
+C-0062,Enterprise,2022-05-24
+C-0063,Small Business,2022-01-28
+C-0064,Consumer,2023-06-05
+C-0065,Consumer,2023-06-06
+C-0066,Consumer,2023-08-08
+C-0067,Enterprise,2022-10-04
+C-0068,Enterprise,2021-11-10
+C-0069,Consumer,2023-04-12
+C-0070,Enterprise,2023-12-21
+C-0071,Consumer,2022-05-15
+C-0072,Small Business,2023-06-15
+C-0073,Consumer,2023-07-09
+C-0074,Enterprise,2023-05-02
+C-0075,Enterprise,2023-02-13
+C-0076,Small Business,2022-02-02
+C-0077,Consumer,2021-12-15
+C-0078,Enterprise,2023-02-08
+C-0079,Enterprise,2022-12-25
+C-0080,Consumer,2022-11-23
+C-0081,Consumer,2022-04-22
+C-0082,Small Business,2021-10-12
+C-0083,Consumer,2023-10-14
+C-0084,Enterprise,2023-07-29
+C-0085,Consumer,2022-02-16
+C-0086,Small Business,2023-02-13
+C-0087,Enterprise,2021-10-03
+C-0088,Enterprise,2022-03-02
+C-0089,Enterprise,2022-06-10
+C-0090,Consumer,2023-12-22
+C-0091,Small Business,2021-12-19
+C-0092,Enterprise,2022-07-22
+C-0093,Small Business,2022-12-19
+C-0094,Enterprise,2022-09-02
+C-0095,Small Business,2023-04-10
+C-0096,Consumer,2023-08-02
+C-0097,Small Business,2021-12-12
+C-0098,Enterprise,2022-09-24
+C-0099,Enterprise,2022-10-21
+C-0100,Enterprise,2022-04-09
+C-0101,Small Business,2023-01-27
+C-0102,Small Business,2023-09-03
+C-0103,Enterprise,2023-04-22
+C-0104,Enterprise,2023-07-26
+C-0105,Small Business,2021-08-02
+C-0106,Consumer,2023-01-24
+C-0107,Consumer,2021-12-06
+C-0108,Consumer,2022-08-12
+C-0109,Enterprise,2023-06-28
+C-0110,Enterprise,2022-07-24
+C-0111,Enterprise,2023-10-19
+C-0112,Consumer,2023-06-28
+C-0113,Small Business,2023-01-08
+C-0114,Enterprise,2023-11-01
+C-0115,Consumer,2022-05-13
+C-0116,Consumer,2021-09-25
+C-0117,Enterprise,2022-05-06
+C-0118,Enterprise,2023-01-22
+C-0119,Small Business,2023-05-16
+C-0120,Enterprise,2023-04-08
+C-0121,Enterprise,2023-04-01
+C-0122,Consumer,2022-03-17
+C-0123,Consumer,2022-03-04
+C-0124,Small Business,2022-06-10
+C-0125,Enterprise,2022-10-15
+C-0126,Enterprise,2021-10-30
+C-0127,Small Business,2022-06-05
+C-0128,Small Business,2022-02-18
+C-0129,Small Business,2023-06-13
+C-0130,Small Business,2022-09-19
+C-0131,Enterprise,2022-03-19
+C-0132,Enterprise,2023-11-07
+C-0133,Small Business,2023-12-09
+C-0134,Enterprise,2021-12-03
+C-0135,Enterprise,2022-05-14
+C-0136,Small Business,2022-06-14
+C-0137,Consumer,2022-01-18
+C-0138,Enterprise,2022-03-28
+C-0139,Consumer,2021-09-05
+C-0140,Enterprise,2021-09-08
+C-0141,Small Business,2022-11-18
+C-0142,Small Business,2022-10-31
+C-0143,Consumer,2023-10-03
+C-0144,Small Business,2023-10-03
+C-0145,Consumer,2022-07-13
+C-0146,Small Business,2022-08-16
+C-0147,Enterprise,2022-12-19
+C-0148,Consumer,2023-04-17
+C-0149,Consumer,2023-01-22
+C-0150,Enterprise,2022-12-22

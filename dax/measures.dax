@@ -1,0 +1,37 @@
+Revenue = SUM(Sales[NetSales])
+
+Gross Profit = SUM(Sales[GrossProfit])
+
+Gross Margin % = DIVIDE([Gross Profit], [Revenue])
+
+Total Orders = DISTINCTCOUNT(Sales[OrderID])
+
+Average Order Value = DIVIDE([Revenue], [Total Orders])
+
+Units Sold = SUM(Sales[Quantity])
+
+Discounted Revenue =
+    CALCULATE(
+        [Revenue],
+        Sales[DiscountPct] > 0
+    )
+
+Prior Year Revenue =
+    CALCULATE(
+        [Revenue],
+        SAMEPERIODLASTYEAR('Calendar'[Date])
+    )
+
+YoY Revenue Change % =
+    DIVIDE(
+        [Revenue] - [Prior Year Revenue],
+        [Prior Year Revenue]
+    )
+
+Repeat Customers =
+    COUNTROWS(
+        FILTER(
+            VALUES(Customers[CustomerID]),
+            CALCULATE(DISTINCTCOUNT(Sales[OrderID])) > 1
+        )
+    )

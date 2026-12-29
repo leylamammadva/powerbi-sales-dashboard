@@ -1,0 +1,11 @@
+ProductID,ProductName,Category,UnitPrice,UnitCost
+P-001,Everyday Mug,Home,12.99,5.10
+P-002,Desk Lamp,Home,34.90,16.20
+P-003,Grid Notebook,Stationery,8.50,2.75
+P-004,Gel Pen Set,Stationery,6.25,1.80
+P-005,Canvas Tote,Accessories,18.00,7.20
+P-006,Travel Bottle,Accessories,22.50,9.40
+P-007,Wireless Mouse,Electronics,29.99,14.00
+P-008,USB-C Hub,Electronics,44.00,23.50
+P-009,Plant Pot,Home,15.75,6.10
+P-010,Weekly Planner,Stationery,11.20,3.90
